@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+    --ink: #22213b;
+    --muted: #74748a;
+    --purple: #7565d9;
+    --purple-dark: #5949bf;
+    --lavender: #f0edff;
+    --line: #e8e6f1;
+    --soft: #f8f7fc;
+    --white: #ffffff;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', Arial, sans-serif; color: var(--ink); background: #faf9fd; line-height: 1.65; }
+.topbar { height: 76px; padding: 0 9%; display: flex; align-items: center; justify-content: space-between; background: white; border-bottom: 1px solid var(--line); }
+.brand { font: 800 27px 'Manrope', sans-serif; letter-spacing: -1.5px; color: var(--ink); text-decoration: none; }
+.brand span { color: var(--purple); }
+.top-note { color: #9995b0; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; }
+.container { width: min(900px, 90%); margin: 55px auto 75px; }
+.form-intro { margin-bottom: 28px; }
+.eyebrow { color: var(--purple); font-size: 11px; font-weight: 700; letter-spacing: 2px; margin-bottom: 12px; }
+h1, h2, h3 { font-family: 'Manrope', sans-serif; line-height: 1.25; }
+.form-intro h1 { font-size: clamp(38px, 5vw, 54px); letter-spacing: -2px; }
+.form-intro h1 span { color: var(--purple); }
+.form-intro > p:not(.eyebrow) { color: var(--muted); font-size: 15px; margin-top: 12px; }
+.steps { display: flex; align-items: center; gap: 13px; margin-top: 27px; color: #b3b0c3; font-size: 12px; font-weight: 700; }
+.steps span { display: flex; align-items: center; gap: 7px; }
+.steps small { font-size: 9px; letter-spacing: 1px; }
+.steps i { width: 55px; height: 1px; background: #ddd9ed; }
+.steps .step-active { color: var(--purple); }
+.form-card, .success-card { background: white; border: 1px solid var(--line); border-radius: 15px; padding: 36px 40px; box-shadow: 0 15px 45px #30266c0a; }
+.form-section-title { display: flex; align-items: center; gap: 14px; margin-bottom: 23px; }
+.form-section-title > span { width: 38px; height: 38px; display: grid; place-items: center; flex: 0 0 38px; border-radius: 10px; background: var(--lavender); color: var(--purple); font: 800 13px 'Manrope'; }
+.form-section-title h2 { font-size: 20px; }
+.form-section-title p { color: var(--muted); font-size: 12px; margin-top: 3px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 19px 20px; }
+.field { display: flex; flex-direction: column; gap: 7px; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-size: 13px; font-weight: 700; }
+.field label b, .required-note b { color: #d66b82; }
+.field input, .field select, .field textarea { width: 100%; border: 1px solid #dedce9; border-radius: 7px; padding: 12px 13px; color: var(--ink); background: white; font: 14px 'DM Sans', sans-serif; outline: none; transition: .2s; }
+.field input, .field select { min-height: 46px; }
+.field textarea { resize: vertical; min-height: 90px; }
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--purple); box-shadow: 0 0 0 3px #7565d91a; }
+.field input::placeholder, .field textarea::placeholder { color: #aaa8b8; }
+.field small { color: #9996aa; font-size: 10px; }
+.second-title { margin-top: 37px; padding-top: 29px; border-top: 1px solid var(--line); }
+.required-note { color: var(--muted); font-size: 11px; margin-top: 24px; }
+.form-actions, .success-actions { display: flex; justify-content: flex-end; gap: 11px; margin-top: 18px; }
+.button { display: inline-flex; justify-content: center; align-items: center; gap: 12px; border: 1px solid transparent; border-radius: 7px; padding: 12px 19px; font: 700 13px 'DM Sans', sans-serif; cursor: pointer; text-decoration: none; transition: .2s; }
+.primary { background: var(--purple); color: white; }
+.primary:hover { background: var(--purple-dark); }
+.secondary { background: white; border-color: #ded9f5; color: var(--purple); }
+.secondary:hover { background: var(--lavender); }
+.error-box { padding: 14px 17px; background: #fff3f4; border: 1px solid #f3d1d6; border-radius: 8px; color: #9b3e50; font-size: 13px; margin-bottom: 25px; }
+.error-box ul { padding-left: 19px; margin-top: 5px; }
+.success-card { padding: 42px; }
+.success-icon { width: 54px; height: 54px; display: grid; place-items: center; background: #e6f7ee; color: #27965d; border-radius: 50%; font-size: 28px; margin-bottom: 22px; }
+.success-card h1 { font-size: clamp(30px, 4vw, 42px); letter-spacing: -1px; }
+.success-message { color: var(--muted); font-size: 14px; margin-top: 9px; }
+.application-heading { display: flex; align-items: center; justify-content: space-between; gap: 15px; border-bottom: 1px solid var(--line); padding: 27px 0 17px; margin-top: 13px; }
+.application-heading span:first-child { color: var(--purple); font-size: 10px; letter-spacing: 1.5px; font-weight: 700; }
+.application-heading h2 { font-size: 21px; margin-top: 5px; }
+.status { background: #e6f7ee; color: #278b58; border-radius: 30px; padding: 7px 12px; font-size: 9px; letter-spacing: 1px; font-weight: 700; }
+.details-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 25px; }
+.detail { padding: 15px 0; border-bottom: 1px solid #f0eef5; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.detail.full { grid-column: 1 / -1; }
+.detail small { color: #9996aa; font-size: 10px; text-transform: uppercase; letter-spacing: 1px; }
+.detail strong { font-size: 14px; overflow-wrap: anywhere; }
+.privacy-note { color: #9996aa; font-size: 10px; text-align: right; margin-top: 20px; }
+footer { padding: 22px 9%; display: flex; justify-content: space-between; gap: 15px; border-top: 1px solid var(--line); color: #9996aa; font-size: 10px; }
+
+@media (max-width: 650px) {
+    .topbar { height: 66px; padding: 0 6%; }
+    .top-note { font-size: 8px; }
+    .container { width: 92%; margin: 35px auto 50px; }
+    .form-card, .success-card { padding: 25px 19px; }
+    .form-grid, .details-grid { grid-template-columns: 1fr; }
+    .field.full, .detail.full { grid-column: auto; }
+    .steps { gap: 7px; }
+    .steps i { width: 20px; }
+    .steps small { font-size: 8px; }
+    .form-actions, .success-actions { flex-direction: column-reverse; }
+    .button { width: 100%; }
+    .application-heading { align-items: flex-start; }
+    footer { padding: 20px 6%; flex-direction: column; }
+}
+@media print {
+    body { background: white; }
+    .topbar, footer, .success-actions, .privacy-note { display: none !important; }
+    .container { width: 100%; margin: 0; }
+    .success-card { border: 0; box-shadow: none; padding: 10px; }
+}
